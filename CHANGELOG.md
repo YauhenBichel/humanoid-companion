@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Security: Pillow 13.0.0, msgpack 1.2.4 and Werkzeug 3.1.9 in the lock file.
 - The teammates (Byte, Tempo, Alesia, Maks), their song library, `humanoid-perform` and the colour
   looks behind them are no longer part of the desktop companion: the music and edu characters are
   kept separately by the author. The companion is the plain humanoid again, as before the teammates.
